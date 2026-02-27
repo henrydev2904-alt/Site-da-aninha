@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacotes • Ana Souza</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Arial Black', sans-serif;
+        }
+
+        body {
+            background: #0b0b0b;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        body::before {
+            content: "🍆💦🔥🍑🍒🍆💦🔥🍑🍒🍆💦🔥🍑🍒";
+            position: absolute;
+            font-size: 80px;
+            color: rgba(255, 0, 70, 0.08);
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            white-space: nowrap;
+            pointer-events: none;
+            transform: rotate(10deg) scale(1.5);
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            background: #111111;
+            border: 4px solid #ff1a4c;
+            border-radius: 80px;
+            padding: 50px 30px;
+            box-shadow: 0 0 70px #ff1a4c;
+            position: relative;
+            z-index: 2;
+        }
+
+        h2 {
+            font-size: 3.5rem;
+            color: #ff1a4c;
+            text-align: center;
+            text-shadow: 0 0 30px red;
+            margin-bottom: 5px;
+        }
+
+        .sub {
+            color: #ff99bb;
+            font-size: 1.6rem;
+            text-align: center;
+            background: #220000;
+            padding: 15px;
+            border-radius: 60px;
+            margin-bottom: 45px;
+            border: 2px solid #ff4d6d;
+        }
+
+        .pacotes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .pacote {
+            background: #1a1a1a;
+            border: 4px solid #ff3355;
+            border-radius: 60px;
+            padding: 35px 20px;
+            flex: 1 1 260px;
+            max-width: 300px;
+            text-align: center;
+            box-shadow: 0 10px 0 #7a0020;
+        }
+
+        .pacote .nome {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #ff1a4c;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px red;
+        }
+
+        .pacote .desc {
+            font-size: 1.4rem;
+            color: #ffb3c6;
+            margin: 20px 0;
+        }
+
+        .pacote .preco {
+            font-size: 3rem;
+            font-weight: 900;
+            color: white;
+            background: #330000;
+            padding: 15px 0;
+            border-radius: 80px;
+            margin: 20px 0;
+            border: 2px solid #ff1a4c;
+        }
+
+        .btn-compra {
+            background: #cc0033;
+            color: white;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            font-weight: 800;
+            font-size: 1.6rem;
+            border-bottom: 6px solid #7a0020;
+        }
+
+        .btn-compra i {
+            font-size: 2rem;
+        }
+
+        .btn-compra:active {
+            transform: translateY(4px);
+            border-bottom-width: 2px;
+        }
+
+        .selo {
+            background: #1e1e1e;
+            border: 2px solid #ff1a4c;
+            padding: 20px;
+            border-radius: 80px;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            margin-top: 30px;
+            color: #ffb3c6;
+            font-size: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .selo i {
+            color: #ff1a4c;
+            margin-right: 6px;
+        }
+
+        .footer-aviso {
+            color: #aaa;
+            text-align: center;
+            margin-top: 25px;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🔥 CONTEÚDOS 🔥</h2>
+        <div class="sub">escolha seu pacote e desbloqueie agora</div>
+
+        <div class="pacotes">
+            <!-- PACOTE SANTINHA -->
+            <div class="pacote">
+                <div class="nome">✨ SANTINHA</div>
+                <div class="desc">40 fotos + 15 vídeos</div>
+                <div class="preco">R$19,90</div>
+                <!-- LINK DE PAGAMENTO -->
+                <a href="https://go.pepperpay.com.br/bou5t" class="btn-compra"><i class="fas fa-lock"></i> COMPRAR</a>
+            </div>
+
+            <!-- PACOTE SAFADA -->
+            <div class="pacote">
+                <div class="nome">🔥 SAFADA</div>
+                <div class="desc">60 fotos + 30 vídeos</div>
+                <div class="preco">R$39,90</div>
+                <a href="https://go.pepperpay.com.br/y9ogt" class="btn-compra"><i class="fas fa-lock"></i> COMPRAR</a>
+            </div>
+
+            <!-- PACOTE PUTINHA -->
+            <div class="pacote">
+                <div class="nome">💋 PUTINHA</div>
+                <div class="desc">100 fotos + 50 vídeos</div>
+                <div class="preco">R$79,90</div>
+                <a href="https://go.pepperpay.com.br/dffyc" class="btn-compra"><i class="fas fa-lock"></i> COMPRAR</a>
+            </div>
+        </div>
+
+        <div class="selo">
+            <span><i class="fas fa-shield-alt"></i> PAGAMENTO 100% SEGURO</span>
+            <span><i class="fas fa-check-circle"></i> BANCO VERIFICADO</span>
+            <span><i class="fas fa-certificate"></i> CERTIFICADO</span>
+        </div>
+        

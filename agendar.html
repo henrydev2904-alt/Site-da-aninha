@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar • Ana Souza</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Arial Black', sans-serif;
+        }
+
+        body {
+            background: #0b0b0b;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        body::before {
+            content: "🍆💦🔥🍑🍒🍆💦🔥🍑🍒🍆💦🔥🍑🍒";
+            position: absolute;
+            font-size: 70px;
+            color: rgba(255, 0, 70, 0.08);
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            white-space: nowrap;
+            pointer-events: none;
+            transform: rotate(-10deg) scale(1.8);
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            background: #111111;
+            border: 4px solid #ff1a4c;
+            border-radius: 80px;
+            padding: 40px 30px;
+            box-shadow: 0 0 60px #ff1a4c;
+            position: relative;
+            z-index: 2;
+        }
+
+        h2 {
+            font-size: 2.8rem;
+            color: #ff1a4c;
+            text-align: center;
+            text-shadow: 0 0 20px red;
+        }
+
+        .sub {
+            color: #ff99bb;
+            font-size: 1.4rem;
+            text-align: center;
+            background: #220000;
+            padding: 12px;
+            border-radius: 50px;
+            margin: 15px 0 30px;
+            border: 2px solid #ff4d6d;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .campo {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .campo label {
+            color: #ff99bb;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-left: 10px;
+        }
+
+        .campo input, .campo select {
+            background: #222;
+            border: 3px solid #ff3355;
+            padding: 18px 25px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            color: white;
+            outline: none;
+        }
+
+        .campo input:focus, .campo select:focus {
+            border-color: #ff0044;
+            box-shadow: 0 0 20px #ff3355;
+        }
+
+        .opcoes-titulo {
+            font-size: 2rem;
+            color: #ff1a4c;
+            margin: 35px 0 20px;
+            text-align: center;
+        }
+
+        .grade-opcoes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .opcao {
+            background: #1a1a1a;
+            border: 3px solid #ff3355;
+            border-radius: 40px;
+            padding: 25px 10px;
+            text-align: center;
+        }
+
+        .opcao .tempo {
+            font-size: 1.6rem;
+            color: white;
+            font-weight: bold;
+        }
+
+        .opcao .preco {
+            font-size: 2.5rem;
+            color: #ff1a4c;
+            font-weight: 900;
+            margin: 10px 0;
+            text-shadow: 0 0 10px red;
+        }
+
+        .btn-pagamento {
+            background: #cc0033;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            border-bottom: 5px solid #7a0020;
+            margin-top: 10px;
+        }
+
+        .btn-pagamento i {
+            font-size: 1.6rem;
+        }
+
+        .btn-pagamento:active {
+            transform: translateY(3px);
+            border-bottom-width: 2px;
+        }
+
+        .selo {
+            background: #1e1e1e;
+            border: 2px solid #ff1a4c;
+            padding: 15px;
+            border-radius: 60px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 35px;
+            color: #ffb3c6;
+            flex-wrap: wrap;
+        }
+
+        .selo i {
+            color: #ff1a4c;
+        }
+
+        .aviso {
+            color: #aaa;
+            text-align: center;
+            margin-top: 15px;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🔥 AGENDAR 🔥</h2>
+        <div class="sub">preencha e escolha o programa</div>
+
+        <form>
+            <div class="campo">
+                <label><i class="fas fa-user"></i> NOME</label>
+                <input type="text" placeholder="Seu nome completo" required>
+            </div>
+            <div class="campo">
+                <label><i class="fas fa-map-marker-alt"></i> ENDEREÇO / BAIRRO</label>
+                <input type="text" placeholder="Cidade e bairro" required>
+            </div>
+            <div class="campo">
+                <label><i class="fab fa-whatsapp"></i> WHATSAPP</label>
+                <input type="tel" placeholder="(DDD) 99999-9999" required>
+            </div>
+
+            <!-- NOVO CAMPO: LOCAL -->
+            <div class="campo">
+                <label><i class="fas fa-bed"></i> LOCAL DO ENCONTRO</label>
+                <select required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="proprio">Local próprio (cliente)</option>
+                    <option value="hotel">Hotel da Ana (consultar valores)</option>
+                </select>
+            </div>
+
+            <!-- NOVO CAMPO: HORÁRIO -->
+            <div class="campo">
+                <label><i class="fas fa-clock"></i> ESCOLHA O HORÁRIO</label>
+                <input type="datetime-local" required>
+            </div>
+        </form>
+
+        <div class="opcoes-titulo">💸 ESCOLHA A DURAÇÃO</div>
+        <div class="grade-opcoes">
+            <!-- 30 min -->
+            <div class="opcao">
+                <div class="tempo">RAPIDINHA</div>
+                <div class="tempo">30 MIN</div>
+                <div class="preco">R$80</div>
+                <!-- COLOQUE O LINK DE PAGAMENTO AQUI -->
+                <a href="https://go.pepperpay.com.br/ftm6c" class="btn-pagamento"><i class="fas fa-bolt"></i> PAGAR</a>
+            </div>
+            <!-- 1h -->
+            <div class="opcao">
+                <div class="tempo">1 HORA</div>
+                <div class="preco">R$130</div>
+                <a href="https://go.pepperpay.com.br/fpqgt" class="btn-pagamento"><i class="fas fa-bolt"></i> PAGAR</a>
+            </div>
+            <!-- 3h -->
+            <div class="opcao">
+                <div class="tempo">3 HORAS</div>
+                <div class="preco">R$230</div>
+                <a href="https://go.pepperpay.com.br/5hxgu" class="btn-pagamento"><i class="fas fa-bolt"></i> PAGAR</a>
+            </div>
+            <!-- Noite toda -->
+            <div class="opcao">
+                <div class="tempo">NOITE TODA</div>
+                <div class="preco">R$350</div>
+                <a href="https://go.pepperpay.com.br/zsbhi" class="btn-pagamento"><i class="fas fa-bolt"></i> PAGAR</a>
+            </div>
+        </div>
+
+        <div class="selo">
+            <span><i class="fas fa-shield-alt"></i> PAGAMENTO SEGURO</span>
+            <span><i class="fas fa-check-circle"></i> BANCO VERIFICADO</span>
+            <span><i class="fas fa-certificate"></i> CERTIFICADO</span>
